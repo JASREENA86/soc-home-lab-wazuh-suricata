@@ -116,7 +116,7 @@ The complete project report (methodology, screenshots, results, and compliance m
 
 ## 👤 Author
 
-**Jasreena Mannambath** — Brototype
+**Jasreena Mannambath**
 
 ---
 
